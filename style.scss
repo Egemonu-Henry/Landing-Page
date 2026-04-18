@@ -1,0 +1,121 @@
+*{
+    border: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    
+
+}
+body{
+    background-color: #ea8e11;
+    // position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .content{
+        background-color: white;
+        color: black;
+        box-shadow: -12px 16px 50px 9px black;;
+        height: 80vh;
+        width: 80%;
+        display: block;
+        margin-top: 50px;
+        margin-bottom: 50px;
+        //  border-top: 50px;
+
+        .navigation{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            .logo img{
+                height: 100px;
+                width: 100px;
+            }
+
+            .nav{
+                padding: 0px 20px;
+                padding-right: 15%;
+                a{
+                    padding:0 20px;
+                    text-decoration: none;
+                    color: black;
+                    
+                }
+                a:hover{
+                    border: solid 5px #ea8e11;
+                    background-color: #ea8e11;
+                    border-radius: 5px;
+                    box-shadow: -4px 4px 9px 1px black;
+                }
+            }
+        }
+
+        .main{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            .text-box{
+                padding-left: 45px;
+                
+                .text h1 span{
+                    display: block;
+                    font-family: 'Times New Roman', Times, serif;
+                    font-weight: 900;
+                    font-size: 30px;
+                }
+                .text-area{
+                    display: flex;
+                    // font-size: 10px;
+                    border: solid 2px #ea8e11;
+                    border-radius: 10px;
+                    justify-content: space-between;
+                    box-shadow: -5px 5px 8px 2px black;
+                    .search-box input{
+                        font-size: larger;
+                        border: none;
+                        outline: none;
+                        border-radius: 10px;
+                        padding: 0 8px;
+                        width: 100%;
+                    }
+                    button{
+                        background-color: #ea8e11;
+                        // border-right: 10px;
+                        padding: 0 20px;
+                        font-size: 12px;
+                        // margin-right: 15px;
+                        border: none;
+                        color: white;
+                        padding: 15px, 30px;
+                        cursor: pointer;
+                        border-radius: 50px;
+                        transition: all 0.5s ease;
+
+                    }
+                    .btn:active{
+                        transform: scale(0.95);
+                        // transform: translateY(3px); this makes the button drift downward as though being pressed but it requires a box shadow propwrty
+                    }
+                }
+            }
+            .picture{
+                border: solid 2px #ea8e11;
+                background-color: #ea8e11;
+                border-radius: 150px;
+                height: 300px;
+                width: 300%;
+                display: block;
+                img{
+                    width: 100%;
+                    height: 100%;
+                    object-fit: contain;
+                    
+                }
+            }
+        }
+        
+
+    }
+}
